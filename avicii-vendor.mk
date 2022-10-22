@@ -18,8 +18,27 @@ PRODUCT_COPY_FILES += \
     vendor/oneplus/avicii/proprietary/odm/etc/camera/fwk_config.json:$(TARGET_COPY_OUT_ODM)/etc/camera/fwk_config.json \
     vendor/oneplus/avicii/proprietary/odm/etc/samsung1024_ams644vk04_eyeprotect_data.xml:$(TARGET_COPY_OUT_ODM)/etc/samsung1024_ams644vk04_eyeprotect_data.xml \
     vendor/oneplus/avicii/proprietary/odm/etc/samsung1024_ams644vk04_srgb_eyeprotect_data.xml:$(TARGET_COPY_OUT_ODM)/etc/samsung1024_ams644vk04_srgb_eyeprotect_data.xml \
+    vendor/oneplus/avicii/proprietary/odm/etc/wifi/01wlan.b0e:$(TARGET_COPY_OUT_ODM)/etc/wifi/01wlan.b0e \
+    vendor/oneplus/avicii/proprietary/odm/etc/wifi/01wlan.b0i:$(TARGET_COPY_OUT_ODM)/etc/wifi/01wlan.b0i \
+    vendor/oneplus/avicii/proprietary/odm/etc/wifi/01wlan.b1e:$(TARGET_COPY_OUT_ODM)/etc/wifi/01wlan.b1e \
+    vendor/oneplus/avicii/proprietary/odm/etc/wifi/01wlan.b1i:$(TARGET_COPY_OUT_ODM)/etc/wifi/01wlan.b1i \
+    vendor/oneplus/avicii/proprietary/odm/etc/wifi/01wlan.b2e:$(TARGET_COPY_OUT_ODM)/etc/wifi/01wlan.b2e \
+    vendor/oneplus/avicii/proprietary/odm/etc/wifi/01wlan.b3e:$(TARGET_COPY_OUT_ODM)/etc/wifi/01wlan.b3e \
+    vendor/oneplus/avicii/proprietary/odm/etc/wifi/01wlan0.b0e:$(TARGET_COPY_OUT_ODM)/etc/wifi/01wlan0.b0e \
+    vendor/oneplus/avicii/proprietary/odm/etc/wifi/01wlan0.b0i:$(TARGET_COPY_OUT_ODM)/etc/wifi/01wlan0.b0i \
+    vendor/oneplus/avicii/proprietary/odm/etc/wifi/01wlan0.b1e:$(TARGET_COPY_OUT_ODM)/etc/wifi/01wlan0.b1e \
+    vendor/oneplus/avicii/proprietary/odm/etc/wifi/01wlan0.b1i:$(TARGET_COPY_OUT_ODM)/etc/wifi/01wlan0.b1i \
+    vendor/oneplus/avicii/proprietary/odm/etc/wifi/01wlan0.b2e:$(TARGET_COPY_OUT_ODM)/etc/wifi/01wlan0.b2e \
+    vendor/oneplus/avicii/proprietary/odm/etc/wifi/01wlan0.b3e:$(TARGET_COPY_OUT_ODM)/etc/wifi/01wlan0.b3e \
+    vendor/oneplus/avicii/proprietary/odm/etc/wifi/01wlan1.b0e:$(TARGET_COPY_OUT_ODM)/etc/wifi/01wlan1.b0e \
+    vendor/oneplus/avicii/proprietary/odm/etc/wifi/01wlan1.b0i:$(TARGET_COPY_OUT_ODM)/etc/wifi/01wlan1.b0i \
+    vendor/oneplus/avicii/proprietary/odm/etc/wifi/01wlan1.b1e:$(TARGET_COPY_OUT_ODM)/etc/wifi/01wlan1.b1e \
+    vendor/oneplus/avicii/proprietary/odm/etc/wifi/01wlan1.b1i:$(TARGET_COPY_OUT_ODM)/etc/wifi/01wlan1.b1i \
+    vendor/oneplus/avicii/proprietary/odm/etc/wifi/01wlan1.b2e:$(TARGET_COPY_OUT_ODM)/etc/wifi/01wlan1.b2e \
+    vendor/oneplus/avicii/proprietary/odm/etc/wifi/01wlan1.b3e:$(TARGET_COPY_OUT_ODM)/etc/wifi/01wlan1.b3e \
     vendor/oneplus/avicii/proprietary/odm/etc/wifi/bdwlan.bin:$(TARGET_COPY_OUT_ODM)/etc/wifi/bdwlan.bin \
     vendor/oneplus/avicii/proprietary/odm/etc/wifi/bdwlanu.bin:$(TARGET_COPY_OUT_ODM)/etc/wifi/bdwlanu.bin \
+    vendor/oneplus/avicii/proprietary/odm/etc/wifi/init.project.wifi.sh:$(TARGET_COPY_OUT_ODM)/etc/wifi/init.project.wifi.sh \
     vendor/oneplus/avicii/proprietary/odm/firmware/100ms_RTP.bin:$(TARGET_COPY_OUT_ODM)/firmware/100ms_RTP.bin \
     vendor/oneplus/avicii/proprietary/odm/firmware/120ms_RTP.bin:$(TARGET_COPY_OUT_ODM)/firmware/120ms_RTP.bin \
     vendor/oneplus/avicii/proprietary/odm/firmware/140ms_RTP.bin:$(TARGET_COPY_OUT_ODM)/firmware/140ms_RTP.bin \
