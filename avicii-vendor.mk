@@ -452,4 +452,5 @@ PRODUCT_PACKAGES += \
     cnss-daemon \
     android.hardware.keymaster@4.0-service-qti \
     vendor.oplus.hardware.cameraMDM@1.0-service \
+    rmt_storage \
     vl53l1_daemon_main
