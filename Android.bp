@@ -5,6 +5,7 @@
 soong_namespace {
     imports: [
         "hardware/oplus",
+        "hardware/qcom-caf/wlan",
         "vendor/oneplus/sm7250-common",
         "vendor/qcom/opensource/display",
     ],
@@ -4976,6 +4977,39 @@ prebuilt_etc_xml {
     src: "proprietary/vendor/etc/vintf/manifest/manifest_oplus_cameramdm.xml",
     filename_from_src: true,
     sub_dir: "vintf/manifest",
+    soc_specific: true,
+}
+
+cc_prebuilt_binary {
+    name: "cnss-daemon",
+    owner: "oneplus",
+    target: {
+        android_arm64: {
+            srcs: [
+                "proprietary/vendor/bin/cnss-daemon",
+            ],
+            shared_libs: [
+                "libcutils",
+                "liblog",
+                "libqmi_cci",
+                "libqmi_common_so",
+                "libnl",
+                "libcld80211",
+                "libperipheral_client",
+                "libmdmdetect",
+                "libqmiservices",
+                "libc++",
+                "libc",
+                "libm",
+                "libdl",
+            ],
+        },
+    },
+    compile_multilib: "64",
+    strip: {
+        none: true,
+    },
+    prefer: true,
     soc_specific: true,
 }
 
